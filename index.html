@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Invitation | Arjun & Priya</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Great+Vibes&family=Lato:wght@300;400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Audio Control -->
+    <div class="music-control" id="music-btn">
+        <span>🎵</span>
+    </div>
+    <audio id="bg-music" loop>
+        <!-- Filename encoded to handle special characters and # -->
+        <source src="Behuli%20%E2%80%93%20Sajan%20Raj%20Vaidya%20%F0%9F%92%8D%20New%20Nepali%20Song%20%23Shorts.mp4"
+            type="audio/mp4">
+        Your browser does not support the audio element.
+    </audio>
+
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Audio Error Message -->
+    <div id="audio-error" class="audio-error">
+        ⚠️ Music file 'bibaha.mp3' not found!
+    </div>
+
+    <!-- Entrance Overlay -->
+    <div id="entrance-overlay" class="entrance-overlay">
+        <div class="entrance-content">
+            <h1 class="entrance-title">Shubh Vivah</h1>
+            <p>Click to Enter the Celebration</p>
+            <div class="entrance-btn">ॐ</div>
+        </div>
+    </div>
+
+    <header class="hero-section">
+        <div class="overlay"></div>
+        <div class="content fade-in-up">
+            <div class="ganesha-symbol">ॐ</div>
+            <h1 class="main-title">Shubh Vivah</h1>
+            <p class="subtitle">We invite you to celebrate the union of</p>
+        </div>
+    </header>
+
+    <section class="mantra-section" id="mantra">
+        <div class="container">
+            <div class="mantra-card scroll-reveal">
+                <h2 class="sanskrit">ॐ श्री गणेशाय नमः । ॐ शुभमस्तु कल्याणम् ।<br>समञ्जतु विश्वे देवाः । स्वस्ति ॥</h2>
+                <p class="translation">"Om, Salutations to Lord Ganesha. May there be auspiciousness and welfare. May
+                    all the Gods be united in blessing us. May there be peace and well-being."</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="couple-section">
+        <div class="container">
+            <div class="couple-wrapper">
+                <div class="person card scroll-reveal">
+                    <div class="image-frame groom-img">
+                        <img src="sir.jpeg" alt="Groom" class="profile-img">
+                    </div>
+                    <h2 class="name">Arjun Timilsina</h2>
+                </div>
+
+                <div class="ampersand scroll-reveal">&</div>
+
+                <div class="person card scroll-reveal">
+                    <div class="image-frame bride-img">
+                        <img src="maam.jpeg" alt="Bride" class="profile-img">
+                    </div>
+                    <h2 class="name">Sweakshya Devkota</h2>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="event-details" id="details">
+        <div class="container">
+            <div class="mantra-mini scroll-reveal">
+                <p class="sanskrit">मंगलम भगवान विष्णु, मंगलम गरुड़ध्वज।<br>मंगलम पुण्डरीकाक्ष, मंगलाय तनो हरि॥</p>
+            </div>
+
+            <div class="details-card card scroll-reveal">
+                <h3>Save the Date</h3>
+                <div class="date-display">
+                    <span class="day">Sunday</span>
+                    <span class="date">15</span>
+                    <span class="month">February</span>
+                    <span class="year">2026</span>
+                </div>
+                <div class="divider"></div>
+                <div class="venue-info">
+                    <h4>Venue</h4>
+                    <p>The Grand Palace Hotel</p>
+                    <p>123 Royal Road, New Delhi</p>
+                </div>
+                <div class="time-info">
+                    <p>Muhurtham: 10:30 AM</p>
+                    <p>Reception: 7:00 PM Onwards</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p class="blessing">With Best Compliments From Friends & Family</p>
+        <p class="rsvp">RSVP: +91 98765 43210</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
