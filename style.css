@@ -727,43 +727,113 @@ body {
 }
 
 /* ============================================
-   RESPONSIVE DESIGN - UPSCALED MOBILE
+   RESPONSIVE DESIGN - UPSCALED MOBILE ADAPTATION
    ============================================ */
-@media (max-width: 992px) {
+
+/* Tablet View (iPad Landscape / Small Laptops) */
+@media (max-width: 1024px) {
     .entrance-title { font-size: 6rem; }
-    .hero-title { font-size: 6.5rem; }
-    .couple-wrapper { gap: 60px; }
+    .hero-title { font-size: 6rem; }
+    .couple-wrapper { gap: 50px; }
     .couple-name { font-size: 3.5rem; }
     .main-ganesh img { width: 120px; }
-    .main-ganesh-left { left: 20px; }
-    .main-ganesh-right { right: 20px; }
+    .main-ganesh-left { left: 30px; }
+    .main-ganesh-right { right: 30px; }
+    .hero-om { font-size: 4rem; }
+    .date-num { font-size: 6rem; }
 }
 
-@media (max-width: 768px) {
-    .entrance-title { font-size: 4.5rem; }
+/* Tablet Portrait (iPad) */
+@media (max-width: 900px) {
+    .container { width: 90%; }
+    .entrance-title { font-size: 5rem; }
     .hero-title { font-size: 5rem; }
-    .couple-wrapper { flex-direction: column; gap: 30px; }
-    .couple-ampersand { padding-top: 20px; font-size: 4rem; }
-    .couple-card { min-width: 100%; box-sizing: border-box; padding: 40px; }
+    .couple-card { min-width: 250px; padding: 40px 30px; }
     .couple-photo { width: 180px; height: 180px; }
-    .gold-frame { width: calc(100% - 60px); height: calc(100% - 60px); margin: 30px; }
+    .couple-name { font-size: 3rem; }
+    .event-card { padding: 50px 30px; }
     .date-num { font-size: 5rem; }
-    .hero-section { padding: 80px 15px 50px; }
+    .main-ganesh img { width: 100px; }
+    .gold-frame { margin: 40px; width: calc(100% - 80px); height: calc(100% - 80px); }
 }
 
-@media (max-width: 480px) {
-    .entrance-title { font-size: 3.5rem; }
-    .hero-title { font-size: 3.5rem; }
-    .hero-subtitle { font-size: 0.9rem; letter-spacing: 4px; }
+/* Mobile Landscape & Large Phones */
+@media (max-width: 768px) {
+    .entrance-title { font-size: 4rem; margin-bottom: 1rem; }
+    .entrance-hindi { font-size: 1.8rem; letter-spacing: 10px; }
+    .om-main { font-size: 4rem; }
+    .om-decor { font-size: 2rem; }
+    .entrance-btn { padding: 12px 40px; font-size: 0.9rem; }
+    
+    .hero-title { font-size: 4rem; }
     .hero-om { font-size: 3.5rem; }
-    .couple-name { font-size: 2.8rem; }
-    .couple-photo { width: 150px; height: 150px; }
-    .mantra-card, .event-card { padding: 40px 25px; }
-    .sanskrit-text { font-size: 1.4rem; }
+    
+    .couple-wrapper { flex-direction: column; gap: 40px; }
+    .couple-ampersand { padding-top: 0; font-size: 4rem; margin: -20px 0; }
+    .couple-card { min-width: 100%; box-sizing: border-box; padding: 40px 20px; }
+    .couple-photo { width: 160px; height: 160px; }
+    
+    .gold-frame { 
+        width: calc(100% - 40px); 
+        height: calc(100% - 40px); 
+        margin: 20px; 
+        border-width: 2px;
+    }
+    .gold-frame::before { top: 10px; left: 10px; right: 10px; bottom: 10px; }
+    
+    .main-ganesh img { width: 90px; }
+    .main-ganesh-left { left: 15px; top: 15px; }
+    .main-ganesh-right { right: 15px; top: 15px; }
+    
     .date-num { font-size: 4rem; }
-    .main-ganesh img { width: 80px; }
+    .hero-section { padding: 90px 15px 50px; } /* More top padding for Ganesh */
+}
+
+/* Mobile Portrait - Small Phones */
+@media (max-width: 480px) {
+    .entrance-title { font-size: 2.8rem; letter-spacing: 2px; }
+    .entrance-hindi { letter-spacing: 6px; font-size: 1.4rem; }
+    .om-main { font-size: 3rem; }
+    .om-decor { font-size: 1.5rem; }
+    .om-section { gap: 15px; }
+    .entrance-invite { font-size: 0.8rem; letter-spacing: 4px; }
+    
+    .hero-title { font-size: 3rem; margin-bottom: 0.5rem; }
+    .hero-subtitle { font-size: 0.75rem; letter-spacing: 3px; }
+    .hero-om { font-size: 2.5rem; }
+    
+    .couple-wrapper { gap: 30px; }
+    .couple-name { font-size: 2.2rem; }
+    .couple-photo { width: 140px; height: 140px; margin-bottom: 20px; }
+    .couple-card::before { font-size: 2rem; top: -20px; }
+    
+    .mantra-card, .event-card { padding: 40px 20px; }
+    .sanskrit-text { font-size: 1.3rem; line-height: 1.6; }
+    .translation-text { font-size: 1rem; }
+    
+    .date-num { font-size: 3.5rem; }
+    .event-heading { font-size: 1.4rem; letter-spacing: 3px; }
+    .venue-heading { font-size: 2rem; }
+    .venue-line { font-size: 1.1rem; }
+    
+    .main-ganesh img { width: 70px; }
+    .main-ganesh { top: 15px; }
     .main-ganesh-left { left: 10px; }
     .main-ganesh-right { right: 10px; }
-    .gold-frame { width: calc(100% - 30px); height: calc(100% - 30px); margin: 15px; border-width: 2px; }
-    .entrance-hindi { letter-spacing: 8px; font-size: 1.8rem; }
+    
+    .gold-frame { margin: 15px; width: calc(100% - 30px); height: calc(100% - 30px); }
+    
+    .footer-blessing { font-size: 1rem; }
+    .main-footer::before { font-size: 2rem; top: -20px; }
+    .main-footer { padding: 60px 20px; }
+}
+
+/* Extra Small Devices */
+@media (max-width: 360px) {
+    .entrance-title { font-size: 2.4rem; }
+    .hero-title { font-size: 2.5rem; }
+    .couple-name { font-size: 1.8rem; }
+    .om-main { font-size: 2.5rem; }
+    .main-ganesh img { width: 60px; }
+    .date-num { font-size: 3rem; }
 }
