@@ -4,117 +4,185 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wedding Invitation | Arjun & Priya</title>
+    <title>Wedding Invitation | Arjun & Sweakshya</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Great+Vibes&family=Lato:wght@300;400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:wght@400;500;600;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Audio Control -->
-    <div class="music-control" id="music-btn">
-        <span>🎵</span>
-    </div>
+    <!-- Hidden Audio -->
     <audio id="bg-music" loop>
-        <!-- Filename encoded to handle special characters and # -->
         <source src="Behuli%20%E2%80%93%20Sajan%20Raj%20Vaidya%20%F0%9F%92%8D%20New%20Nepali%20Song%20%23Shorts.mp4"
             type="audio/mp4">
-        Your browser does not support the audio element.
     </audio>
 
-    <canvas id="particle-canvas"></canvas>
-
-    <!-- Audio Error Message -->
-    <div id="audio-error" class="audio-error">
-        ⚠️ Music file 'bibaha.mp3' not found!
-    </div>
-
-    <!-- Entrance Overlay -->
+    <!-- ENTRANCE OVERLAY - KEEP THIS SAME -->
     <div id="entrance-overlay" class="entrance-overlay">
-        <div class="entrance-content">
-            <h1 class="entrance-title">Shubh Vivah</h1>
-            <p>Click to Enter the Celebration</p>
-            <div class="entrance-btn">ॐ</div>
+        <!-- Ganesh Top Left - Outside Border -->
+        <div class="ganesh-corner ganesh-top-left">
+            <img src="ganesh.png" alt="Ganesha">
+        </div>
+        <!-- Ganesh Top Right - Outside Border -->
+        <div class="ganesh-corner ganesh-top-right">
+            <img src="ganesh.png" alt="Ganesha">
+        </div>
+
+        <!-- Gold Frame -->
+        <div class="gold-frame">
+            <!-- Ornate Corner Flourishes -->
+            <div class="frame-corner corner-tl">❧</div>
+            <div class="frame-corner corner-tr">❧</div>
+            <div class="frame-corner corner-bl">❧</div>
+            <div class="frame-corner corner-br">❧</div>
+
+            <div class="entrance-content">
+                <!-- Om Symbol -->
+                <div class="om-section">
+                    <span class="om-decor">☙</span>
+                    <span class="om-main">ॐ</span>
+                    <span class="om-decor">❧</span>
+                </div>
+
+                <!-- Main Title -->
+                <h1 class="entrance-title">Subha Bibaha</h1>
+
+                <!-- Hindi Title -->
+                <p class="entrance-hindi">शुभ विवाह</p>
+
+                <!-- Divider -->
+                <div class="entrance-divider">
+                    <span class="divider-line"></span>
+                    <span class="divider-star">✦</span>
+                    <span class="divider-line"></span>
+                </div>
+
+                <!-- Invitation Text -->
+                <p class="entrance-invite">YOU ARE CORDIALLY INVITED</p>
+
+                <!-- Enter Button -->
+                <div class="entrance-btn">
+                    <span class="btn-text">ENTER</span>
+                    <span class="btn-star">✦</span>
+                </div>
+            </div>
         </div>
     </div>
 
-    <header class="hero-section">
-        <div class="overlay"></div>
-        <div class="content fade-in-up">
-            <div class="ganesha-symbol">ॐ</div>
-            <h1 class="main-title">Shubh Vivah</h1>
-            <p class="subtitle">We invite you to celebrate the union of</p>
-        </div>
-    </header>
+    <!-- ========================================
+         MAIN CONTENT - ELEGANT ROYAL DESIGN
+         ======================================== -->
+    <main class="main-content">
 
-    <section class="mantra-section" id="mantra">
-        <div class="container">
-            <div class="mantra-card scroll-reveal">
-                <h2 class="sanskrit">ॐ श्री गणेशाय नमः । ॐ शुभमस्तु कल्याणम् ।<br>समञ्जतु विश्वे देवाः । स्वस्ति ॥</h2>
-                <p class="translation">"Om, Salutations to Lord Ganesha. May there be auspiciousness and welfare. May
-                    all the Gods be united in blessing us. May there be peace and well-being."</p>
+        <!-- Hero Section -->
+        <header class="hero-section">
+            <!-- Ganesh Corners on Main Page -->
+            <div class="main-ganesh main-ganesh-left">
+                <img src="ganesh.png" alt="Ganesha">
             </div>
-        </div>
-    </section>
+            <div class="main-ganesh main-ganesh-right">
+                <img src="ganesh.png" alt="Ganesha">
+            </div>
 
-    <section class="couple-section">
-        <div class="container">
-            <div class="couple-wrapper">
-                <div class="person card scroll-reveal">
-                    <div class="image-frame groom-img">
-                        <img src="sir.jpeg" alt="Groom" class="profile-img">
+            <div class="hero-content">
+                <div class="hero-om">ॐ</div>
+                <h1 class="hero-title">Subha Bibaha</h1>
+                <p class="hero-subtitle">WE INVITE YOU TO CELEBRATE THE UNION OF</p>
+            </div>
+        </header>
+
+        <!-- Mantra Section -->
+        <section class="mantra-section">
+            <div class="container">
+                <div class="mantra-card scroll-reveal">
+                    <h2 class="sanskrit-text">ॐ श्री गणेशाय नमः । ॐ शुभमस्तु कल्याणम् ।<br>समञ्जतु विश्वे देवाः ।
+                        स्वस्ति ॥</h2>
+                    <p class="translation-text">"Om, Salutations to Lord Ganesha. May there be auspiciousness and
+                        welfare. May all the Gods be united in blessing us. May there be peace and well-being."</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Couple Section -->
+        <section class="couple-section">
+            <div class="container">
+                <div class="couple-wrapper">
+                    <!-- Groom -->
+                    <div class="couple-card scroll-reveal">
+                        <div class="couple-photo">
+                            <img src="sir.jpeg" alt="Groom" class="photo-img">
+                        </div>
+                        <h2 class="couple-name">Arjun<br>Timilsina</h2>
+                        <p class="couple-role">The Groom</p>
                     </div>
-                    <h2 class="name">Arjun Timilsina</h2>
-                </div>
 
-                <div class="ampersand scroll-reveal">&</div>
+                    <!-- Ampersand -->
+                    <div class="couple-ampersand scroll-reveal">&</div>
 
-                <div class="person card scroll-reveal">
-                    <div class="image-frame bride-img">
-                        <img src="maam.jpeg" alt="Bride" class="profile-img">
+                    <!-- Bride -->
+                    <div class="couple-card scroll-reveal">
+                        <div class="couple-photo">
+                            <img src="maam.jpeg" alt="Bride" class="photo-img">
+                        </div>
+                        <h2 class="couple-name">Sweakshya<br>Devkota</h2>
+                        <p class="couple-role">The Bride</p>
                     </div>
-                    <h2 class="name">Sweakshya Devkota</h2>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section class="event-details" id="details">
-        <div class="container">
-            <div class="mantra-mini scroll-reveal">
-                <p class="sanskrit">मंगलम भगवान विष्णु, मंगलम गरुड़ध्वज।<br>मंगलम पुण्डरीकाक्ष, मंगलाय तनो हरि॥</p>
+        <!-- Mini Mantra -->
+        <section class="mini-mantra">
+            <div class="container">
+                <p class="mini-sanskrit scroll-reveal">मंगलम भगवान विष्णु, मंगलम गरुड़ध्वज।<br>मंगलम पुण्डरीकाक्ष,
+                    मंगलाय तनो हरि॥</p>
             </div>
+        </section>
 
-            <div class="details-card card scroll-reveal">
-                <h3>Save the Date</h3>
-                <div class="date-display">
-                    <span class="day">Sunday</span>
-                    <span class="date">15</span>
-                    <span class="month">February</span>
-                    <span class="year">2026</span>
-                </div>
-                <div class="divider"></div>
-                <div class="venue-info">
-                    <h4>Venue</h4>
-                    <p>The Grand Palace Hotel</p>
-                    <p>123 Royal Road, New Delhi</p>
-                </div>
-                <div class="time-info">
-                    <p>Muhurtham: 10:30 AM</p>
-                    <p>Reception: 7:00 PM Onwards</p>
+        <!-- Event Details -->
+        <section class="event-section">
+            <div class="container">
+                <div class="event-card scroll-reveal">
+                    <h3 class="event-heading">Save the Date</h3>
+
+                    <div class="event-date">
+                        <span class="date-day">SUNDAY</span>
+                        <span class="date-num">15</span>
+                        <span class="date-month">FEBRUARY</span>
+                        <span class="date-year">2026</span>
+                    </div>
+
+                    <div class="event-star">✦</div>
+
+                    <div class="event-venue">
+                        <h4 class="venue-heading">Venue</h4>
+                        <p class="venue-line">The Grand Palace Hotel</p>
+                        <p class="venue-line">123 Royal Road, New Delhi</p>
+                    </div>
+
+                    <div class="event-time">
+                        <p>Muhurtham: 10:30 AM</p>
+                        <p>Reception: 7:00 PM Onwards</p>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <footer class="footer">
-        <p class="blessing">With Best Compliments From Friends & Family</p>
-        <p class="rsvp">RSVP: +91 98765 43210</p>
-    </footer>
+        <!-- Footer -->
+        <footer class="main-footer">
+            <p class="footer-blessing">With Best Compliments From Friends & Family</p>
+            <div class="footer-stars">
+                <span>✦</span>
+                <span>✦</span>
+                <span>✦</span>
+            </div>
+            <p class="footer-rsvp">RSVP: +91 98765 43210</p>
+        </footer>
+    </main>
 
     <script src="script.js"></script>
 </body>
