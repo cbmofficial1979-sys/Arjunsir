@@ -749,15 +749,8 @@ body {
 }
 
 .main-footer::before {
-    content: '👑';
-    position: absolute;
-    top: -25px;
-    left: 50%;
-    transform: translateX(-50%);
-    font-size: 2.5rem;
-    background: var(--cream);
-    padding: 0 20px;
-    color: var(--gold);
+    content: '';
+    display: none;
 }
 
 .footer-blessing {
