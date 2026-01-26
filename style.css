@@ -544,13 +544,14 @@ body {
 }
 
 .couple-name {
-    font-family: var(--font-script);
-    font-size: 4.5rem;
-    /* HUGE NAME */
+    font-family: var(--font-serif);
+    font-size: 3.5rem;
     color: var(--royal-red);
     margin-bottom: 15px;
-    line-height: 1.1;
+    line-height: 1.2;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+    font-weight: 600;
+    letter-spacing: 2px;
 }
 
 .couple-role {
